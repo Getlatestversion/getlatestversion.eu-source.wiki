@@ -3,4 +3,4 @@ Welcome to the Wiki of Getlatestversion.eu - the first European Community on App
 
 ## Topics
 
-* Introduction to Getlatestversion.eu
+* [Introduction to Getlatestversion.eu](https://github.com/Getlatestversion/getlatestversion.eu-source/wiki/Introduction-to-Getlatestversion.eu)
