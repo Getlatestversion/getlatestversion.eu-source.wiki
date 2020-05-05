@@ -4,7 +4,7 @@
 Create a new directory for the post. Suggested  
 `content/post/<author>/<year>/<post-title>/`
 
-Create an `index.md` file with the content. If you have multiple translations, add the language code suffix, otherwise it English is assumed.
+Create an `index.md` file with the content. If you have multiple translations, add the language code suffix, otherwise English is assumed.
 
 Images should be dropped in the same directory, e.g.
 ```
@@ -15,7 +15,7 @@ Images should be dropped in the same directory, e.g.
     content/post/giuliov/20/my-title/myimage2.jpg
 ```
 
-The current theme do not support cover images. You can embed the image with the usual syntax. Recommend to add a `cover-` prefix in case we find/enhance the theme.
+The current theme do not support cover images. You can embed the image with the usual syntax. Recommend to add a `cover-` prefix in case we replace/enhance the theme.
 
 ## Mandatory Front matter
 ```
