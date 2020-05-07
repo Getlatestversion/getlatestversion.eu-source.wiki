@@ -6,6 +6,8 @@
 
 ** You can use field *publishDate* to determine a publication date, this will permit you to merge the PR before the actual publishing. Once the branch will be closed the post will be scheduled.
 
+front-matter instructions [here](https://gohugo.io/content-management/front-matter/#predefined)
+
 **Remember to set draft to false or remove it entirely**. Draft is not used because all new post are in dedicated branch.
 
 ## Rules
